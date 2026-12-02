@@ -27,6 +27,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Fixed
 - Fixed issue with getting users with specific user attribute value (REST API)
 
+## [2.1.0] - 2026-12-02
+
+##  Changed
+- Upgrade to Keycloak 26.6.9
+- Tokens for REST API calls must include the `kc-admin-api` scope and Admin API audience
+
 
 
 

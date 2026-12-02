@@ -7,12 +7,16 @@ A keycloak plugin to support extensions to admin User REST API
 | 1.0.0                  | 22.0.5 +         |
 | 1.1.0                  | 22.0.13-1.17     |
 | 2.0.0                  | 26.5.0           |
+| 2.0.1                  | 26.6.6           |
+| 2.0.2                  | 26.6.9           |
 
 
 ## General configuration options 
 
 In order to be able for a (service account) user to use REST API, appropriate realm-management roles need to be created and assigned to this user.
 Roles have the format 'manage-user-attribute-{user_attribute_key}' . Fe 'manage-user-attribute-perunEntitlements'
+
+From Keycloak 26.6.8 / plugin 2.0.2 onward, clients and service accounts that call this API must also have the built-in `kc-admin-api` client scope assigned (as a default or optional scope), the same requirement as for the Admin REST API.
 
 ## REST API
 
